@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="profile-container">
+
+        <header class="profile-header">
+            <div class="profile-main-info">
+                <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-picture">
+                <div class="profile-text">
+                    <h1>Jane Doe</h1>
+                    <p class="title">Web Developer</p>
+                    <p class="location"><i class="fas fa-map-marker-alt"></i> New York, USA</p>
+                </div>
+            </div>
+
+            <div class="id-card-wrapper" onclick="this.classList.toggle('flipped')">
+                <div class="id-card">
+                    <div class="card-front">
+                        <img src="https://via.placeholder.com/100" alt="Profile Picture" class="card-profile-pic">
+                        <h2>Jane Doe</h2>
+                        <p>Web Developer</p>
+                        <div class="card-details">
+                            <span>ID: #123456</span>
+                            <span>Valid Thru: 12/26</span>
+                        </div>
+                    </div>
+
+                    <div class="card-back">
+                        <p>Contact Info</p>
+                        <ul>
+                            <li><i class="fas fa-envelope"></i> jane.doe@example.com</li>
+                            <li><i class="fas fa-phone"></i> +1 234 567 890</li>
+                            <li><i class="fab fa-linkedin"></i> linkedin.com/in/janedoe</li>
+                        </ul>
+                        <p class="signature">Jane Doe</p>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main class="profile-main">
+            <section class="section-card">
+                <h2><i class="fas fa-info-circle"></i> About Me</h2>
+                <p>
+                    Passionate and creative Web Developer with 5+ years of experience in building user-friendly and responsive websites. I specialize in front-end technologies and enjoy solving complex problems to deliver high-quality digital solutions.
+                </p>
+            </section>
+
+            <section class="section-card">
+                <h2><i class="fas fa-briefcase"></i> Experience</h2>
+                <div class="experience-item">
+                    <h3>Senior Frontend Developer</h3>
+                    <p class="company">Tech Innovators Inc. | <span>2022 - Present</span></p>
+                    <ul>
+                        <li>Led the development of a new e-commerce platform using React.js.</li>
+                        <li>Collaborated with design team to implement UI/UX improvements.</li>
+                        <li>Optimized website performance, reducing load times by 30%.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section-card">
+                <h2><i class="fas fa-award"></i> Certifications</h2>
+                <ul>
+                    <li>Certified JavaScript Developer - W3Schools</li>
+                    <li>Frontend Development Libraries - freeCodeCamp</li>
+                </ul>
+            </section>
+
+            <section class="section-card">
+                <h2><i class="fas fa-code"></i> Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <i class="fab fa-html5 fa-3x"></i>
+                        <p>HTML5</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-css3-alt fa-3x"></i>
+                        <p>CSS3</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-js-square fa-3x"></i>
+                        <p>JavaScript</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-react fa-3x"></i>
+                        <p>React</p>
+                    </div>
+                    <div class="skill-item">
+                        <i class="fab fa-php fa-3x"></i>
+                        <p>PHP</p>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
